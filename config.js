@@ -49,19 +49,19 @@ window.ROMANCE_CONFIG = {
    *    le contourner. N'y mets jamais un vrai mot de passe (banque, mail…).    */
   lock: {
     enabled: true,
-    hash: 'f85d8bd31777b05f8bfcc4523e82fc5e7a374dca5562ad7fdde82d6484d6440e',
-    hint: 'Indice : ta date de naissance, au format JJ/MM/AAAA.'
+    hash: '9d48a483f4e67602d18030ee261a563e2f517a2fb6dc4da77e1f420cbc557214',
+    hint: 'Indice : Ma date de naissance, au format JJ/MM/AAAA.'
   },
 
   /* ---------- Musique de chaque page ------------------------------------- *
    * Les fichiers sont dans le dossier assets/. Tu peux en ajouter d'autres.   */
   music: {
     lock:       'musique.mp3',
-    accueil:    'musique.mp3',
+    accueil:    'musique0.mp3',
     confession: 'musique2.mp3',
     reasons:    'musique1.mp3',
     letter:     'musique3.mp3',
-    memories:   'musique.mp3',
+    memories:   'musique4.mp3',
     quiz:       'musique2.mp3',
     game:       'musique1.mp3',
     hundred:    'musique3.mp3',
@@ -73,7 +73,7 @@ window.ROMANCE_CONFIG = {
   /* ---------- Page 4 : la lettre ----------------------------------------- *
    * {name} = son prénom (ou « toi » s'il est vide), {sender} = ton prénom.    */
   letter: {
-    to: 'Chère {name},',
+    to: 'Chère {🩵},',
     paragraphs: [
       'J’ai longtemps cherché les bons mots… et je crois que les plus simples sont aussi les plus vrais.',
       'Depuis que tu es dans mes pensées, tout me semble plus lumineux. Un seul message de toi suffit à changer ma journée.',
