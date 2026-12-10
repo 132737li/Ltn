@@ -41,7 +41,7 @@ window.ROMANCE_CONFIG = {
    *                                                                           *
    * ➜ Pour CHANGER le mot de passe :                                          *
    *   1. ouvre le site, appuie sur F12, onglet « Console »                    *
-   *   2. tape  romanceHash('JJMMAAAA')  (ex. romanceHash('30102007')) + Entrée *
+   *   2. tape  romanceHash('JJMMAAAA')  (ex. romanceHash('17072006')) + Entrée *
    *   3. copie le long texte obtenu à la place de « hash » ci-dessous         *
    *                                                                           *
    * ⚠️ Sur un site gratuit sans serveur, ce mot de passe est un jeu           *
