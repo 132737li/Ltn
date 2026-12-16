@@ -37,17 +37,17 @@ window.ROMANCE_CONFIG = {
    *           pour qu'on ne le lise pas directement dans le code).            *
    * hint    : indice affiché après 3 essais ratés.                            *
    *                                                                           *
-   * Mot de passe actuel : sa date d'anniversaire.                             *
-   *                                                                          *
+   * Mot de passe actuel : 17072006 (sa date d'anniversaire, JJMMAAAA).        *
+   *                                                                           *
    * ➜ Pour CHANGER le mot de passe :                                          *
    *   1. ouvre le site, appuie sur F12, onglet « Console »                    *
-   *   2. tape  romanceHash('JJMMAAAA')  (ex. romanceHash('30102007')) + Entrée *
+   *   2. tape  romanceHash('JJMMAAAA')  (ex. romanceHash('password')) + Entrée *
    *   3. copie le long texte obtenu à la place de « hash » ci-dessous         *
    *                                                                           *
    * ⚠️ Sur un site gratuit sans serveur, ce mot de passe est un jeu           *
    *    romantique, pas un coffre-fort : quelqu'un de très technique pourrait  *
    *    le contourner. N'y mets jamais un vrai mot de passe (banque, mail…).    */
-    lock: {
+      lock: {
     enabled: true,
     hash: '9d48a483f4e67602d18030ee261a563e2f517a2fb6dc4da77e1f420cbc557214',
     hint: 'Indice : Ma date de naissance, au format JJ/MM/AAAA.'
@@ -57,11 +57,11 @@ window.ROMANCE_CONFIG = {
    * Les fichiers sont dans le dossier assets/. Tu peux en ajouter d'autres.   */
   music: {
     lock:       'musique.mp3',
-    accueil:    'musique.mp3',
+    accueil:    'musique0.mp3',
     confession: 'musique2.mp3',
     reasons:    'musique1.mp3',
     letter:     'musique3.mp3',
-    memories:   'musique.mp3',
+    memories:   'musique4.mp3',
     quiz:       'musique2.mp3',
     game:       'musique1.mp3',
     hundred:    'musique3.mp3',
@@ -181,8 +181,8 @@ window.ROMANCE_CONFIG = {
    *  - email    : ton adresse e-mail                                          *
    * Si les deux sont vides, le menu « Partager » du téléphone s'ouvre.        */
   contact: {
-    whatsapp: '',
-    email: ''
+    whatsapp: '25776672387',
+    email: 'lirakoze602@gmail.com'
   },
 
   /* ---------- Page 8 : les 100 raisons ----------------------------------- */

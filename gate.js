@@ -7,7 +7,7 @@
 // ====== TES RÉGLAGES ======
 var GATE = {
   whatsapp: "25776672387",          // ton numéro WhatsApp, sans + ni espaces
-  admin: "Lionel Irakoze",          // nom affiché à la place d'« administrateur »
+  admin: "Léon Corazón",          // nom affiché à la place d'« administrateur »
   project: "",                      // nom du projet dans le message ("" = titre de la page)
   id: "",                           // identifiant du projet ("" = automatique, d'après le dossier du site)
   days: 3600,                         // le visiteur reste connecté pendant X jours (0 = jusqu'à la fermeture de l'onglet)
