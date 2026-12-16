@@ -1283,7 +1283,10 @@
     const WRONG = [
       'ACCÈS REFUSÉ\nDate incorrecte.',
       'ACCÈS REFUSÉ\nVérifiez le jour, le mois et l’année.',
-      'ACCÈS REFUSÉ\nWho are you ?'
+      'ACCÈS REFUSÉ\nWho are you ?',
+      'ACCÈS REFUSÉ\nSame day as John Abraham',
+      'ACCÈS REFUSÉ\nSame month as Tom Cruise',
+      'ACCÈS REFUSÉ\nOnly me...'
     ];
 
     let tries = 0;
