@@ -37,7 +37,7 @@ window.ROMANCE_CONFIG = {
    *           pour qu'on ne le lise pas directement dans le code).            *
    * hint    : indice affiché après 3 essais ratés.                            *
    *                                                                           *
-   * Mot de passe actuel : sa date d'anniversaire.                             *
+   * Mot de passe actuel : 17072006 (sa date d'anniversaire, JJMMAAAA).        *
    *                                                                           *
    * ➜ Pour CHANGER le mot de passe :                                          *
    *   1. ouvre le site, appuie sur F12, onglet « Console »                    *
@@ -49,7 +49,7 @@ window.ROMANCE_CONFIG = {
    *    le contourner. N'y mets jamais un vrai mot de passe (banque, mail…).    */
   lock: {
     enabled: true,
-    hash: '9d48a483f4e67602d18030ee261a563e2f517a2fb6dc4da77e1f420cbc557214',
+    hash: '999eda8150326b5df97f51cdcb410b3396f48ce163af08dfa8ec75ca202a7ccb',
     hint: 'Indice : Ma date de naissance, au format JJ/MM/AAAA.'
   },
 
@@ -73,7 +73,7 @@ window.ROMANCE_CONFIG = {
   /* ---------- Page 4 : la lettre ----------------------------------------- *
    * {name} = son prénom (ou « toi » s'il est vide), {sender} = ton prénom.    */
   letter: {
-    to: 'Chère {🩵},',
+    to: 'Chère {name},',
     paragraphs: [
       'J’ai longtemps cherché les bons mots… et je crois que les plus simples sont aussi les plus vrais.',
       'Depuis que tu es dans mes pensées, tout me semble plus lumineux. Un seul message de toi suffit à changer ma journée.',
