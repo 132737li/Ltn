@@ -47,10 +47,10 @@ window.ROMANCE_CONFIG = {
    * ⚠️ Sur un site gratuit sans serveur, ce mot de passe est un jeu           *
    *    romantique, pas un coffre-fort : quelqu'un de très technique pourrait  *
    *    le contourner. N'y mets jamais un vrai mot de passe (banque, mail…).    */
-  lock: {
-   enabled: true,
-    hash: 'f85d8bd31777b05f8bfcc4523e82fc5e7a374dca5562ad7fdde82d6484d6440e',
-    hint: 'Indice : ta date de naissance, au format JJ/MM/AAAA.'
+    lock: {
+    enabled: true,
+    hash: '9d48a483f4e67602d18030ee261a563e2f517a2fb6dc4da77e1f420cbc557214',
+    hint: 'Indice : Ma date de naissance, au format JJ/MM/AAAA.'
   },
 
   /* ---------- Musique de chaque page ------------------------------------- *
